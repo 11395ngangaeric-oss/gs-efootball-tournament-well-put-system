@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>GS eFootball Tournament</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <header>
+             <div class="logo">⚽ GS eFOOTBALL</div>
+             <nav>
+                <a href="#home">Home</a>
+                <a href="#register">Register</a>
+                <a href="#status">Check Status</a>
+                <a href="#admin">Admin</a>
+             </nav>
+        </header>
+        <section class="hero" id="home">
+            <p class="tag">WELCOME TO THE COMPETITION</p>
+            <h1>GS eFOOTBALL<br><span>TOURNAMENT</span></h1>
+            <p>Register today. Compete tomorrow. Become a champion.</p>
+            <h2>ENTRY FEE: KSh 100</h2>
+            <a href="#register" class="btn">REGISTER NOW</a>
+        </section>
+        <section id="register">
+             <h2>Participant Registration</h2>
+             <div class="card">
+                <form id="registrationForm">
+                    <label>Full Name</label>
+                    <input type="text" id="playerName"
+                     placeholder="Enter your full name" required>
+                     <label>Phone Number</label>
+                     <input type="tel" id="phone"
+                     placeholder="0712345678" required>
+                      <div class="payment">
+                        <h3>PAYMENT INSTRUCTIONS</h3>
+                        <p>Registration fee: <b>KSh 100</b></p>
+                        <p>Send M-Pesa to:</p>
+                        <h2>0797220119</h2>
+                      </div>
+                      <label class="check">
+                        <input type="checkbox" id="paymentAcknowledged" required>
+                        I understand that I must pay KSh 100.
+                      </label>
+                      <button type="submit">CONTINUE</button>
+                </form>
+                <form id="referenceForm" class="hidden">
+                 <h3>Submit M-Pesa Payment Code</h3>
+                    <p id="paymentPrompt"></p>
+                    <label>M-Pesa Reference Code</label>
+                    <input type="text" id="mpesaRef"
+                    placeholder="Enter M-Pesa code" required>
+                    <button type="submit">SUBMIT PAYMENT</button>
+                    <button type="button" id="backToDetails">
+                         BACK
+                    </button>
+                </form>
+                 <p id="registrationMessage"></p>
+                 <p id="referenceMessage"></p>
+             </div>
+        </section>
+        <section id="status">
+            <h2>Check Registration Status</h2>
+            <div class="card">
+                <input type="tel" id="statusPhone"
+                 placeholder="Enter registered phone number">
+                 <button id="checkStatus">CHECK STATUS</button>
+                 <div id="statusResult"></div>
+            </div>
+        </section>
+        <section id="admin">
+            <h2>Administrator Login</h2>
+            <div class="card" id="adminLoginCard">
+                <form id="adminLoginForm">
+                     <label>Admin PIN</label>
+                     <input type="password" id="adminPin"
+                     placeholder="Enter admin PIN" required>
+                     <button type="submit">LOGIN</button>
+                     <p id="adminLoginMessage"></p>
+                </form>
+            </div>
+            <div id="adminPanel" class="hidden">
+                <h3>ADMIN DASHBOARD</h3>
+                <button id="adminLogout">LOG OUT</button>
+                <h3>Tournament Capacity</h3>
+                <select id="capacity">
+                     <option value="24">24 Participants</option>
+                     <option value="32">32 Participants</option>
+                     <option value="48">48 Participants</option>
+                </select>
+                 <button id="saveCapacity">SAVE CAPACITY</button>
+                 <div class="stats">
+                    <div class="stat">
+                         <h3 id="confirmedCount">0</h3>
+                         <p>Confirmed</p>
+                    </div>
+                    <div class="stat">
+                         <h3 id="pendingCount">0</h3>
+                         <p>Pending</p>
+                    </div>
+                    <div class="stat"></div>
+                     <h3 id="totalCollected">KSh 0</h3>
+                      <p>Money Collected</p>
+                 </div>
+                  <div class="stat">
+                     <h3 id="placesLeft">24</h3>
+                      <p>Places Remaining</p>
+                  </div>
+            </div>
+            <h3>Registered Participants</h3>
+             <div class="table-container">
+                <table>
+                     <thead>
+                        <tr>
+                            <th>Name</th>
+                            <th>Phone</th>
+                            <th>M-Pesa Code</th>
+                            <th>Status</th>
+                            <th>Action</th>
+                        </tr>
+                     </thead>
+                     <tbody id="participantsTable">
+                        <tr>
+                             <td colspan="5">No participants yet.</td>
+                        </tr>
+                     </tbody>
+                </table>
+             </div>
+             <button id="exportCsv">EXPORT PARTICIPANTS</button>
+             </div>
+        </section>
+        <footer>
+            <h3>GS eFOOTBALL TOURNAMENT</h3>
+            <p>Play Fair. Compete Hard. Become a Champion.</p>
+        </footer>
+        <script src="script.js"></script>
+    </body>
+</html>

@@ -1,0 +1,244 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    }
+    html {
+        scroll-behavior: smooth;
+       }
+    body {
+           font-family: Arial, sans-serif;
+             background: #0b1020;
+              color: white;
+              }
+              header {
+                 background: #111a2e;
+                  padding: 20px 7%;
+                  display: flex;
+                  justify-content: space-between;
+                  align-items: center;
+                  border-bottom: 2px solid #b7f32b;
+}
+logo {
+    font-size: 21px;
+    font-weight: bold;
+    color: #b7f32b;
+}
+nav {
+    display: flex;
+    gap: 22px;
+}
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 13px;
+}
+nav a:hover {
+    color: #b7f32b;
+}
+.hero {
+    text-align: center;
+     padding: 100px 20px;
+    background: linear-gradient(135deg, #172744, #090d19);
+}
+.tag {
+    color: #b7f32b;
+    letter-spacing: 3px;
+    font-size: 12px;
+    font-weight: bold;
+}
+.hero h1 {
+    font-size: 55px;
+    margin: 20px 0;
+}
+.hero h1 span {
+    color: #b7f32b;
+}
+.hero p {
+    margin: 15px;
+    color: #c3cbd9;
+}
+.hero h2 {
+    color: #b7f32b;
+    margin: 25px;
+}
+.btn {
+    display: inline-block;
+    background: #b7f32b;
+    color: #101708;
+    padding: 14px 30px;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+}
+section {
+    padding: 65px 20px;
+    text-align: center;
+}
+section h2 {
+    margin-bottom: 25px;
+}
+.card {
+    background: #172238;
+    max-width: 500px;
+    margin: auto;
+    padding: 30px;
+    border-radius: 10px;
+    border: 1px solid #34425a;
+    text-align: left;
+}
+label {
+    display: block;
+    margin: 15px 0 8px;
+    font-weight: bold;
+    font-size: 13px;
+}
+input, select {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #40516b;
+    border-radius: 5px;
+    background: #0d1628;
+    color: white;
+    font-size: 14px;
+}
+input:focus, select:focus {
+    outline: 2px solid #b7f32b;
+}
+button {
+    width: 100%;
+    padding: 14px;
+    margin-top: 15px;
+    border: none;
+    border-radius: 5px;
+    background: #b7f32b;
+    color: #101708;
+    font-weight: bold;
+    cursor: pointer;
+}
+button:hover {
+    background: #d2ff63;
+}
+.payment {
+    background: #263650;
+    padding: 20px;
+    margin-top: 20px;
+    border-radius: 7px;
+    text-align: center;
+}
+.payment h3 {
+    color: #b7f32b;
+    margin-bottom: 12px;
+}
+.payment h2 {
+    color: #b7f32b;
+    margin: 10px;
+}
+.check {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 12px;
+}
+.check input {
+    width: auto;
+}
+.hidden {
+    display: none !important;
+}
+#registrationMessage,
+#referenceMessage,
+#adminLoginMessage {
+    margin-top: 12px;
+    font-size: 13px;
+}
+.success {
+    color: #b7f32b;
+}
+.error {
+    color: #ff7078;
+}
+.stats {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+    margin: 25px 0;
+}
+.stat {
+    background: #263650;
+    padding: 15px 8px;
+    border-radius: 6px;
+}
+.stat h3 {
+    color: #b7f32b;
+    font-size: 20px;
+}
+.stat p {
+    font-size: 11px;
+    margin-top: 5px;
+}
+.table-container {
+     overflow-x: auto;
+     margin-top: 20px;
+     }
+     table {
+        width: 100%;
+         border-collapse: collapse;
+          min-width: 650px;
+          background: #172238;
+          font-size: 12px;
+          }
+          th, td {
+            padding: 13px 10px;
+            border: 1px solid #34425a;
+            text-align: left;
+            }
+            th {
+                 background: #263650;
+                  color: #b7f32b;
+                  }
+                  .action-btn {
+                     width: auto;
+                     padding: 8px;
+                      margin: 3px;
+                      font-size: 10px;
+                      }
+                      .reject {
+                         background: #a52c3a;
+                          color: white;
+                          }
+                          footer {
+                            background: #111a2e;
+                             text-align: center;
+                             padding: 30px;
+                              border-top: 2px solid #b7f32b;
+                              }
+                              footer h3 {
+                                color: #b7f32b;
+                                }
+                                footer p {
+                                     color: #aab5c9;
+                                      font-size: 12px;
+                                      margin-top: 8px;
+                                      }
+                                      @media (max-width: 650px) {
+                                        header {
+                                            flex-direction: column;
+                                            gap: 15px;
+                                             }
+                                            nav {
+                                                flex-wrap: wrap;
+                                                justify-content: center;
+                                                gap: 13px;
+                                                 }
+                                                 .hero h1 {
+                                                     font-size: 38px;
+                                                     }
+                                                     .stats {
+                                                        grid-template-columns: repeat(2, 1fr);
+                                                        }
+                                                        .card {
+                                                             padding: 20px;
+                                                             }
+                                                             }
